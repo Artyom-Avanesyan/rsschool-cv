@@ -1,1 +1,1 @@
-# rsschool-cv
+https://github.com/Artyom-Avanesyan/rsschool-cv.git
